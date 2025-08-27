@@ -1,0 +1,75 @@
+/* Reset básico */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffe6f0; /* Rosa bem clarinho */
+    color: #4a004d;
+  }
+  
+  /* Container principal */
+  .App {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Header */
+  header {
+    background-color: #ffb6c1; /* Rosa claro */
+    padding: 20px;
+    border-bottom: 4px solid #ff69b4; /* Rosa médio */
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  /* Cartão do perfil */
+  .cartao {
+    background-color: #fff0f5;
+    border: 2px solid #ffb6c1;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px auto;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.2);
+    transition: transform 0.2s;
+  }
+  
+  .cartao:hover {
+    transform: scale(1.02);
+  }
+  
+  .cartao img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #ff69b4;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+  
+  .cartao h2 {
+    margin: 10px 0 5px;
+    color: #d63384;
+  }
+  
+  .cartao h3 {
+    margin: 0;
+    font-weight: normal;
+    color: #8b008b;
+  }
+  
+  .cartao p {
+    font-size: 14px;
+    color: #4a004d;
+  }
+  
+  /* Footer */
+  footer {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #ffc0cb;
+    color: #800040;
+    font-size: 14px;
+    border-top: 2px solid #ff69b4;
+  }
+  
